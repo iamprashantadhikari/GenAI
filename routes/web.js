@@ -1,5 +1,5 @@
 const express = require("express");
-const generateResponse = require("../controllers/GenAiController");
+const generateResponse = require("../controllers/genAiController");
 
 const router = express.Router();
 

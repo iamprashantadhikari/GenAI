@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Node GenAI Studio</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace" aria-label="Prompt workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Node + Gemini</p>
+            <h1>GenAI Studio</h1>
+          </div>
+          <div class="status-pill" id="statusPill">Ready</div>
+        </header>
+
+        <section class="suggestions" aria-label="Prompt examples">
+          <button type="button" data-prompt="Explain Node.js streams with a practical example.">
+            Explain streams
+          </button>
+          <button type="button" data-prompt="Create a 5 step learning path for Express.js APIs.">
+            Learning path
+          </button>
+          <button type="button" data-prompt="Review this JavaScript idea and suggest improvements:">
+            Review an idea
+          </button>
+        </section>
+
+        <section class="conversation" id="conversation" aria-live="polite">
+          <article class="message ai-message empty-state">
+            <span class="avatar">AI</span>
+            <div class="message-body">
+              <strong>Ask anything to start.</strong>
+              <p>Your prompt will be sent to your Express route, then Gemini will answer here.</p>
+            </div>
+          </article>
+        </section>
+
+        <form class="prompt-form" id="promptForm">
+          <label class="sr-only" for="promptInput">Prompt</label>
+          <textarea
+            id="promptInput"
+            name="content"
+            rows="4"
+            placeholder="Type your prompt here..."
+            autocomplete="off"
+          ></textarea>
+          <div class="form-actions">
+            <span id="hintText">Enter to send, Shift + Enter for a new line.</span>
+            <button type="submit" id="submitButton">Ask Gemini</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

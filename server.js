@@ -9,6 +9,9 @@ app.get("/", (req, res) => {
   res.send("hello");
 });
 
+//route
+app.use("/test", require("./routes/web"));
+
 app.listen(8080, () => {
   console.log("Server running on 8080");
 });

@@ -1,6 +1,6 @@
 const { GoogleGenAI } = require("@google/genai");
 require("dotenv").config();
-const express = require("express");
+// const express = require("express");
 
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 

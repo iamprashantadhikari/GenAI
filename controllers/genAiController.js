@@ -25,12 +25,17 @@ const generateResponse = async (req, res) => {
     if (response) {
       res.status(200).send({
         success: true,
-        message: "Gemini:" + response.text,
+        message: "Gemini: " + response.text,
       });
     }
-    console.log("Gemini:", response.text);
+    // console.log("Gemini: ", response.text);
   } catch (error) {
     console.error("Error calling Gemini API:", error);
+    return res.status(500).send({
+      success: false,
+      message: "Error: ",
+      error,
+    });
   }
 };
 
